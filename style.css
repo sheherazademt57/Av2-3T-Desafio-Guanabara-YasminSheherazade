@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
+:root {
+    --font-padrao: Arial, Verdana, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: rgb(111, 235, 164);
+    font-family: var(--font-padrao);
+}
+
+header {
+    min-height: 140px;
+    text-align: center;
+    padding-top: 40px;
+    background: linear-gradient(to top, rgb(3, 78, 40), rgb(64, 218, 154));
+}
+
+header > h1 {
+    color: white;
+    text-shadow: 2px 2px 0px rgb(70, 69, 69);
+}
+
+header > p {
+    color: white;
+    padding-top: 30px;
+    max-width: 500px;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin: auto;
+    text-shadow: 2px 2px 0px rgb(109, 108, 108);
+}
+
+nav {
+    background-color: rgb(3, 78, 40);
+    padding: 10px;
+}
+
+nav > a {
+    color: white;
+    padding: 10px;
+}
+
+nav > a:hover {
+    background-color: rgb(11, 87, 49);
+    color: rgb(44, 189, 140);
+}
+
+main {
+    min-width: 300px;
+    max-width: 1000px;
+    margin: auto;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgb(59, 57, 57);
+}
+
+main h1 {
+    color: rgb(24, 82, 59);
+}
+
+main h2 {
+    color: rgb(32, 109, 78);
+    background-image: linear-gradient(to right, rgba(31, 141, 95, 0.219), transparent);
+}
+
+main p {
+    margin: 15px 0px;
+    text-align: justify;
+    line-height: 1.5em;
+}
+
+main img {
+    width: 100%;
+}
+
+main img.pequena {
+    width: 50%;
+    display: block;
+    margin: auto;
+}
+
+main strong {
+    color: rgb(14, 95, 57);
+}
+
+div.video {
+    background-color: rgb(6, 78, 54);
+    margin: 0px -20px 30px -20px;
+    padding: 20px;
+    padding-bottom: 56.5%;
+    position: relative;
+}
+
+div.video > iframe {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+}
+
+aside {
+    background-color: rgba(177, 241, 214, 0.87);
+    padding: 10px;
+    box-shadow: 3px 3px 8px rgb(122, 121, 121);
+}
+
+aside > h3{
+    background-color: rgba(23, 173, 111, 0.87);
+    color: white;
+    padding: 5px;
+    margin: -10px -10px 0px -10px;
+}
+
+aside > ul {
+    list-style-position: inside;
+    columns: 2;
+}
+
+
+footer {
+    background-color: rgb(15, 54, 24);
+    color: white;
+    text-align: center;
+}
